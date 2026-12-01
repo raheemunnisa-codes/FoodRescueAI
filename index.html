@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FoodRescue AI</title><link rel="stylesheet" href="/static/style.css"></head><body><header><div class="brand">🌱 FoodRescue <span>AI</span></div><nav><a href="#donate">Donate Food</a><a href="#available">Find Food</a></nav></header><main><section class="hero"><div><p class="eyebrow">SHARE MORE · WASTE LESS</p><h1>Good food deserves a second chance.</h1><p>Help your community reduce food waste. Share surplus food or find available donations nearby.</p><a class="btn" href="#donate">Post a Donation →</a></div><div class="illustration">🥗<small>Every meal matters</small></div></section><section id="donate"><h2>Share surplus food</h2><p>Only list food that has been stored and handled safely.</p><form id="foodForm"><label>Food name<input name="name" required maxlength="120" placeholder="e.g. Packed vegetable rice"></label><label>Quantity<input name="quantity" required maxlength="120" placeholder="e.g. 10 portions"></label><label>Collection location<input name="location" required maxlength="120" placeholder="e.g. College canteen"></label><label>Organizer contact<input name="contact" required maxlength="120" placeholder="Phone or email (stored privately in this demo)"></label><button class="btn" type="submit">Post food</button><p id="formMessage" role="status"></p></form></section><section id="available"><h2>Available food</h2><p>Browse recent food donations and request collection.</p><div id="foodList" class="cards"></div></section></main><footer>FoodRescue AI · College project demo · Food safety must be verified before collection.</footer>
+  </footer>
+
+<form id="requestForm" style="display:none"><
+  <h2>Request Food</h2>
+  <input name="name" placeholder="Your Name" required>
+  <input name="phone" placeholder="Phone Number" required>
+  <button type="submit">Submit Request</button>
+</form>
+    <script src="/static/script.js"></script></body></html>

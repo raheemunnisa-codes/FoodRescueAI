@@ -1,0 +1,16 @@
+:root{font-family:Arial,sans-serif;color:#17382a;background:#f7faf7}*{box-sizing:border-box}body{margin:0}header{display:flex;justify-content:space-between;align-items:center;padding:22px max(6%,calc((100% - 1100px)/2));background:#fff;box-shadow:0 2px 12px #143b2410}.brand{font-size:23px;font-weight:800}.brand span{color:#25a76a}nav{display:flex;gap:20px}a{color:inherit;text-decoration:none}nav a:hover{color:#218953}main{max-width:1100px;margin:auto;padding:20px}.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:35px;align-items:center;min-height:380px;padding:30px 0}.eyebrow{color:#259961;font-size:13px;font-weight:bold;letter-spacing:2px}h1{font-size:clamp(32px,5vw,54px);line-height:1.1;margin:14px 0}p{color:#63766b;line-height:1.65}.btn{display:inline-block;border:0;background:#218953;color:white;padding:14px 23px;border-radius:9px;font-size:15px;font-weight:bold;cursor:pointer}.btn:hover{background:#146a3e}.illustration{background:linear-gradient(135deg,#dcf6df,#b5e7ca);height:290px;border-radius:25px;display:flex;align-items:center;justify-content:center;flex-direction:column;font-size:110px}.illustration small{font-size:17px;font-weight:bold}section:not(.hero){margin:35px 0;padding:25px;background:white;border-radius:17px;box-shadow:0 6px 25px #143b2410}h2{margin-bottom:4px}form{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{display:flex;flex-direction:column;gap:8px;font-weight:bold;font-size:14px}input{border:1px solid #cbdcd0;border-radius:8px;padding:13px;font-size:15px}form button{justify-self:start}#formMessage{margin:0;align-self:center}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:22px}.food-card{border:1px solid #dceae0;border-radius:12px;padding:20px;background:#fbfffc}.food-card h3{margin:0}.food-card button{margin-top:10px}.tag{color:#23864f;font-weight:bold;font-size:13px}footer{text-align:center;padding:30px;color:#64786a;font-size:13px}@media(max-width:700px){.hero{grid-template-columns:1fr}.illustration{height:180px;font-size:75px}form{grid-template-columns:1fr}header{padding:18px}nav{gap:10px;font-size:13px}}
+#requestForm {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #888;
+    z-index: 1000;
+    width: 90%;
+    max-width: 400px;
+    max-height: 90vh;
+    overflow-y: auto;
+}

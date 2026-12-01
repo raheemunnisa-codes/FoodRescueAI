@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FoodRescue AI - Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e8f5e9;
+            text-align: center;
+            padding-top: 80px;
+        }
+        .login-box {
+            background: white;
+            padding: 30px;
+            max-width: 350px;
+            margin: auto;
+            border-radius: 12px;
+        }
+        input, button {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+        }
+        button {
+            background: #198754;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h1>🌱 FoodRescue AI</h1>
+        <h2>Login</h2>
+
+        <form method="POST" action="/login">
+            <input type="email" name="email"
+                   placeholder="Email Address" required>
+
+            <input type="password" name="password"
+                   placeholder="Password" required>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p>Don't have an account?
+            <a href="/register">Register</a>
+        </p>
+    </div>
+</body>
+</html>
